@@ -1,6 +1,4 @@
 > You found a wiki page!
->
-> Every GitHub repository has their own mini version of Wikipedia built in. The wiki is a lesser-used feature in many repositories but when populated, you'll usually find extra documentation here. Just like with Wikipedia, these pages can be edited by anyone.
 
 At the heart of GitHub is an open source version control system called *Git*. A version control system keeps track of changes you make to your code, and has powerful features like the the ability to visit previous versions. Git is a specific "brand" of version control that is responsible for everything GitHub-related that happens on your computer.
 
@@ -19,13 +17,13 @@ Git requires you to set up a username so it can associate code changes with an i
 
 First, set your username
 ```bash
-$ git config --global user.name "Johnny Appleseed"
+$ git config --global user.name "Pan Marry"
 ```
 
 Then, confirm that you have set it correctly
 ```bash
 $ git config --global user.name
-> Johnny Appleseed
+> Pan Marry
 ```
 
 ### Set your email address
